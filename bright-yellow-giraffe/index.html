@@ -8,12 +8,16 @@
     <link rel="stylesheet" href="TemplateData/style.css">
 
     <style>
+      body {
+        background: #2ad4eb;
+      }
+
       #rotate-overlay {
         display: none;
         position: fixed;
         inset: 0;
-        background: #1a1a1a;
-        color: #ffffff;
+        background: #5E24F8;
+        color: #FD8F06;
         z-index: 9999;
         flex-direction: column;
         align-items: center;
@@ -33,9 +37,8 @@
   </head>
   <body>
     <div id="rotate-overlay">
-      <div style="font-size: 48px; margin-bottom: 16px;">📱↻</div>
       <h2>Please rotate your device</h2>
-      <p>Book is designed to be read in landscape mode</p>
+      <p>This book is designed to be read in landscape mode</p>
     </div>
     <div id="unity-container" class="unity-desktop">
       <canvas id="unity-canvas" width=1920 height=1080 tabindex="-1"></canvas>
@@ -47,9 +50,8 @@
       </div>
       <div id="unity-warning"> </div>
       <div id="unity-footer">
-        <div id="unity-logo-title-footer"></div>
         <div id="unity-fullscreen-button"></div>
-        <div id="unity-build-title">The Bright Yellow Giraffe</div>
+        <div id="unity-build-title"></div>
       </div>
     </div>
     <script>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>The Bright Yellow Giraffe Bonus Unlock</title>
+    <style>
+        @font-face {
+        font-family: 'Nunito';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url('fonts/nunito-v20-latin-regular.woff2') format('woff2'),
+            url('fonts/nunito-v20-latin-regular.woff') format('woff'),
+            url('fonts/nunito-v20-latin-regular.ttf') format('truetype');
+        }
+
+        @font-face {
+        font-family: 'Archivo Black';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url('fonts/ArchivoBlack-Regular.ttf') format('truetype');
+        }
+
+        * {
+        box-sizing: border-box;
+        }
+
+        body {
+        margin: 0;
+        min-height: 100dvh;
+        background-color: #ffffff;
+        color: #9a9a9a;
+        font-family: 'Nunito', Verdana, sans-serif;
+        font-size: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        }
+
+        .thank-you-wrap {
+        width: 65%;
+        max-width: 640px;
+        margin: 0 auto;
+        text-align: center;
+        font-size: 145%;
+        line-height: 160%;
+        }
+
+        h1 {
+        margin: 0 0 12px;
+        font-family: 'Nunito', Verdana, sans-serif;
+        font-size: 1.5em;
+        font-weight: 400;
+        color: #3609ff;
+        line-height: 1.3em;
+        }
+
+        p {
+        margin: 0 0 18px;
+        }
+
+        .code-box {
+        background-color: #ffffff;
+        border: 2px solid #3609ff;
+        border-radius: 10px;
+        padding: 18px 20px;
+        margin: 22px auto;
+        font-family: 'Archivo Black', Verdana, sans-serif;
+        font-size: 1.5em;
+        letter-spacing: 0.08em;
+        color: #3609ff;
+        user-select: all;
+        transition: border-color 0.3s, color 0.3s;
+        }
+
+        .code-box:hover {
+        border-color: #ff3366;
+        color: #ff3366;
+        }
+
+        .copy-btn {
+        background-color: #3609ff;
+        color: #ffffff;
+        border: none;
+        border-radius: 10px;
+        padding: 12px 24px;
+        font-family: 'Nunito', Verdana, sans-serif;
+        font-size: 0.8em;
+        font-weight: 400;
+        cursor: pointer;
+        transition: background-color 0.3s, transform 0.15s;
+        }
+
+        .copy-btn:hover {
+        background-color: #ff3366;
+        }
+
+        .copy-btn:active {
+        transform: scale(0.98);
+        }
+
+        .hint {
+        margin-top: 22px;
+        margin-bottom: 0;
+        font-size: 0.75em;
+        line-height: 1.5;
+        color: #9a9a9a;
+        }
+
+        .hint a {
+        color: #3609ff;
+        text-decoration: none;
+        transition: color 0.3s;
+        }
+
+        .hint a:hover {
+        color: #ff006a;
+        }
+
+        @media only screen and (max-width: 961px) {
+        .thank-you-wrap {
+            width: 85%;
+            font-size: 125%;
+        }
+        }
+
+        @media only screen and (max-width: 500px) {
+        .thank-you-wrap {
+            width: 92%;
+            font-size: 105%;
+        }
+
+        h1 {
+            font-size: 1.25em;
+        }
+        }
+    </style>
+    </head>
+    <body>
+    <main class="thank-you-wrap">
+        <h1>Thanks!</h1>
+        <p>Enter this code in the book's unlock box to open the bonus content:</p>
+
+        <div class="code-box" id="unlock-code">THEBYG123</div>
+
+        <button class="copy-btn" type="button" onclick="copyCode()">Copy Code</button>
+
+        <p class="hint">
+        Head back to your open book tab and paste or type the code there.
+        </p>
+    </main>
+
+    <script>
+        function copyCode() {
+        const code = document.getElementById("unlock-code").textContent;
+        navigator.clipboard.writeText(code).then(() => {
+            const btn = document.querySelector(".copy-btn");
+            btn.textContent = "Copied!";
+            setTimeout(() => {
+            btn.textContent = "Copy Code";
+            }, 2000);
+        });
+        }
+    </script>
+    </body>
+</html>
